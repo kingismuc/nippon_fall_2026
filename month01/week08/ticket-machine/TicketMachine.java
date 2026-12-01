@@ -66,4 +66,12 @@ public class TicketMachine {
         return temp;
 
     }
+    public void setPrice(int newPrice){
+        if(newPrice > 0){
+            price = newPrice;
+        }
+        else{
+            System.out.println("Үнэ эерэг байх ёстой: " + newPrice);
+        }
+    }
 }

@@ -23,9 +23,7 @@ public class GradeBook {
     //true буцаана)
     public boolean addScore(int score){
         if(score >= 0 && score <= 100){
-            for(int i = 0; i < 100; ++i){
-            scores[i] += i;
-            
+            scores[] += score
         }
         return true;
     }

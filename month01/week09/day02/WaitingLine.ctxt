@@ -1,0 +1,11 @@
+#BlueJ class context
+#Tue Dec 01 15:16:39 ULAT 2026
+comment0.target=WaitingLine
+comment0.text=\n Write a description of class WaitingLine here.\n\n @author (your name)\n @version (a version number or a date)\n
+comment1.params=maxCapacity
+comment1.target=WaitingLine(int)
+comment2.params=name
+comment2.target=boolean join(java.lang.String)
+comment3.target=java.lang.String serveNext()
+comment4.target=int getWaitingCount()
+numComments=5

@@ -57,4 +57,28 @@ public class TicketMachineTest {
         assertEquals(700, machine.refundBalance());
         assertEquals(0, machine.getBalance());
     }
+    @Test
+    public void testTicketMachineBeyond(){
+        TicketMachine m = new TicketMachine(1000);
+        m.insertMoney(999);
+        m.printTicket();
+        m.getBalance();     // → 999
+        m.getTotal();       // → 0
+        m.insertMoney(1);
+        m.printTicket();
+        m.getBalance();     // → 0
+        m.getTotal();       // → 1000
+    }
+    @Test
+    public void priceCanChange(){
+        TicketMachine tm = new TicketMachine(1000);
+        tm.setPrice(1500);
+        assertEquals(1500, tm.getPrice());
+    }
+    @Test
+    public void zeroPriceIsIgnored(){
+        TicketMachine tm = new TicketMachine(1000);
+        tm.setPrice(0);
+        assertEquals(1000, tm.getPrice());
+    }
 }

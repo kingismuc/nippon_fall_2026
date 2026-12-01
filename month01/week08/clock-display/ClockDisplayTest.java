@@ -36,4 +36,10 @@ public class ClockDisplayTest {
         clock.timeTick();
         assertEquals("00:00", clock.getTime());
     }
+    @Test
+    public void minutesSinceMidnightTest(){
+    assertEquals(0, new ClockDisplay(0, 0).minutesSinceMidnight());
+    assertEquals(90, new ClockDisplay(1, 30).minutesSinceMidnight());   // → 90
+    assertEquals(1439, new ClockDisplay(23, 59).minutesSinceMidnight());   // → 1439
+    }
 }

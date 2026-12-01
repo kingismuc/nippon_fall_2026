@@ -41,5 +41,12 @@ public class ClockDisplay {
         {
             hours.increment();
         }
+        
     }
+    /** Шөнө дундаас хойш өнгөрсөн минут. */
+    public int minutesSinceMidnight(){
+        int a = hours.getValue();
+        int b = minutes.getValue();
+        return (a * 60) + b;
+    }    
 }

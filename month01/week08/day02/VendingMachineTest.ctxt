@@ -1,0 +1,7 @@
+#BlueJ class context
+#Wed Nov 25 15:06:21 ULAT 2026
+comment0.target=VendingMachineTest
+comment1.target=void testBuyItemAndGetChange()
+comment2.target=void testInsufficientFundsReturnsMinusOne()
+comment3.target=void testOutOfStockReturnsMinusOne()
+numComments=4
