@@ -39,4 +39,10 @@ public class CafeTest {
     public void serveEmptyIsNull() {
         assertNull(cafe.serveNext());
     }
+    @Test
+    public void testCakeCustomer(){
+        cafe.join(new CakeCustomer("Сараа"));
+        cafe.join(new CakeCustomer("Бат"));
+        assertEquals(20, cafe.totalMinutes());
+    }
 }

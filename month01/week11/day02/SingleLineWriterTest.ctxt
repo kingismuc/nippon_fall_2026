@@ -1,0 +1,7 @@
+#BlueJ class context
+#Tue Dec 15 17:28:22 ULAT 2026
+comment0.target=SingleLineWriterTest
+comment0.text=\n The test class SingleLineWriterTest.\n\n @author  (your name)\n @version (a version number or a date)\n
+comment1.target=void testSingleLineWriter()
+comment2.target=void testSingleLineWriterKeepFile()
+numComments=3

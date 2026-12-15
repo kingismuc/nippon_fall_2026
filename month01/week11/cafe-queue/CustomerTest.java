@@ -40,4 +40,9 @@ public class CustomerTest {
     public void isCustomerTest() {
         assertTrue(new TeaCustomer("Сараа").isCustomer());
     }
+    @Test
+    public void testCakeCustomer(){
+        Customer cake = new CakeCustomer("Бат");
+        assertEquals(10, cake.getServiceMinutes());
+    }
 }

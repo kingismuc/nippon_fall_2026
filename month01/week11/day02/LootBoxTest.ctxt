@@ -1,0 +1,6 @@
+#BlueJ class context
+#Tue Dec 15 15:20:23 ULAT 2026
+comment0.target=LootBoxTest
+comment1.target=void testInitialState()
+comment2.target=void testOpenBoxReturnsValidReward()
+numComments=3

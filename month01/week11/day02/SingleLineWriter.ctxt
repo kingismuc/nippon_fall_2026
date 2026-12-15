@@ -1,0 +1,6 @@
+#BlueJ class context
+#Tue Dec 15 17:27:54 ULAT 2026
+comment0.target=SingleLineWriter
+comment1.params=filePath text
+comment1.target=boolean saveText(java.lang.String, java.lang.String)
+numComments=2
